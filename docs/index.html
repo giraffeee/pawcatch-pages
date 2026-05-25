@@ -4,11 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PawCatch · 喵抓抓</title>
-  <meta http-equiv="refresh" content="0; url=privacy.html">
-  <link rel="canonical" href="privacy.html">
+  <meta name="description" content="Official pages for PawCatch (喵抓抓) — support and privacy.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #faf9f7;
+      --card: #fff;
+      --accent: #c45c26;
+      --border: #e8e4df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f0ec;
+        --muted: #b8b4ad;
+        --bg: #121110;
+        --card: #1c1b19;
+        --accent: #e88b5a;
+        --border: #2e2c28;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0 0 2rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .links a {
+      display: block;
+      padding: 1rem 1.25rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: border-color 0.15s ease;
+    }
+    .links a:hover { border-color: var(--accent); }
+    .links a span {
+      display: block;
+      font-weight: 400;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+    .contact {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .contact a { color: var(--accent); }
+    footer {
+      margin-top: 2.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
-  <p><a href="privacy.html">Privacy Policy · 隐私政策</a></p>
-  <p>Contact: <a href="mailto:zhuanyiyi@qq.com">zhuanyiyi@qq.com</a></p>
+  <main>
+    <h1>PawCatch</h1>
+    <p class="tagline">喵抓抓 · Cat screen game for iOS</p>
+
+    <nav class="links" aria-label="Site pages">
+      <a href="support.html">
+        Support · 技术支持
+        <span>Help, FAQ, and contact</span>
+      </a>
+      <a href="privacy.html">
+        Privacy Policy · 隐私政策
+        <span>How we handle your information</span>
+      </a>
+    </nav>
+
+    <p class="contact">
+      Email: <a href="mailto:zhuanyiyi@qq.com">zhuanyiyi@qq.com</a>
+    </p>
+
+    <footer>
+      <p>© 2026 PawCatch · 喵抓抓</p>
+    </footer>
+  </main>
 </body>
 </html>
